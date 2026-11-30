@@ -2022,6 +2022,4067 @@
     }
   },
   {
+    "id": "m_2M85c1",
+    "match_id": "m_2M85c1",
+    "league": "Ligue 1",
+    "league_id": "l_3FJFUl",
+    "season": "2026/2027",
+    "date": "2026-11-29",
+    "match": {
+      "id": "m_2M85c1",
+      "home_team": {
+        "id": "t_3t6spd",
+        "name": "Toulouse",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/1f5139af48bf869cbecf3c4444a0761f443e5feaf6ff3b8a559c6d0bc1631d8f.webp"
+      },
+      "away_team": {
+        "id": "t_3Ng6PH",
+        "name": "Rennes",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/87e4093af8a42182c2394abd11392cfe7a9b5988266f8161a20e126a66a8238b.webp"
+      },
+      "date": "2026-11-29",
+      "time_utc": "2026-11-29T16:15:00Z",
+      "status": "finished",
+      "score_home": 3,
+      "score_away": 2
+    },
+    "collected_at": "2026-11-30T20:31:20.490519+00:00",
+    "stats": {
+      "match_id": "m_2M85c1",
+      "home_team": {
+        "id": "t_3t6spd",
+        "name": "Toulouse",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/1f5139af48bf869cbecf3c4444a0761f443e5feaf6ff3b8a559c6d0bc1631d8f.webp"
+      },
+      "away_team": {
+        "id": "t_3Ng6PH",
+        "name": "Rennes",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/87e4093af8a42182c2394abd11392cfe7a9b5988266f8161a20e126a66a8238b.webp"
+      },
+      "periods": [
+        {
+          "period": "All",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "42",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "6",
+                  "away": "11",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "5",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "21",
+                  "away": "13",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "8",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "12",
+                  "away": "11",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "1",
+                  "away": "3",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "8 (47%)",
+                  "away": "9 (53%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "6 (50%)",
+                  "away": "8 (44%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "46",
+                  "away": "41",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "38 (54%)",
+                  "away": "32 (46%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "2.41",
+                  "away": "1.73",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "1.62",
+                  "away": "0.94",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "2.41",
+                  "away": "1.66",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.71",
+                  "away": "0.69",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.91",
+                  "away": "0.26",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "1",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "3 (75%)",
+                  "away": "6 (24%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "348 (85%)",
+                  "away": "587 (90%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "23 (45%)",
+                  "away": "19 (50%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "105",
+                  "away": "354",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "243",
+                  "away": "233",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "411",
+                  "away": "649",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "11",
+                  "away": "20",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "11",
+                  "away": "36",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "3",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "4",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "2",
+                  "away": "11",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "9",
+                  "away": "10",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "0",
+                  "away": "12",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "9",
+                  "away": "22",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "38",
+                  "away": "62",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "4",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "348 (85%)",
+                  "away": "587 (90%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "5",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "2",
+                  "away": "0",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "2",
+                  "away": "10",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "2.41",
+                  "away": "1.73",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "9",
+                  "away": "22",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "11",
+                  "away": "36",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "1",
+                  "away": "3",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "period": "FirstHalf",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "18",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "2",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "0",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "10",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "2",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "5",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "0",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "5 (56%)",
+                  "away": "4 (44%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "2 (40%)",
+                  "away": "3 (30%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "23",
+                  "away": "19",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "18 (55%)",
+                  "away": "15 (45%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "1.96",
+                  "away": "0.15",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "1.17",
+                  "away": "0.15",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "1.83",
+                  "away": "0.00",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.26",
+                  "away": "0.12",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.91",
+                  "away": "0.02",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "0",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "3 (100%)",
+                  "away": "0 (0%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "185 (85%)",
+                  "away": "327 (91%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "10 (45%)",
+                  "away": "13 (54%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "69",
+                  "away": "191",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "116",
+                  "away": "136",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "217",
+                  "away": "358",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "4",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "9",
+                  "away": "17",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "2",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "3",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "2",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "7",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "0",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "7",
+                  "away": "4",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "38",
+                  "away": "62",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "3",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "185 (85%)",
+                  "away": "327 (91%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "4",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "2",
+                  "away": "0",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "2",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "1.96",
+                  "away": "0.15",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "7",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "9",
+                  "away": "17",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "0",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "24",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "4",
+                  "away": "8",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "5",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "11",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "6",
+                  "away": "0",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "7",
+                  "away": "5",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "3 (38%)",
+                  "away": "5 (63%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "4 (57%)",
+                  "away": "5 (63%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "23",
+                  "away": "22",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "20 (54%)",
+                  "away": "17 (46%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.45",
+                  "away": "1.58",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "0.45",
+                  "away": "0.80",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "0.57",
+                  "away": "1.66",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.45",
+                  "away": "0.56",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.00",
+                  "away": "0.23",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "0 (0%)",
+                  "away": "6 (33%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "163 (84%)",
+                  "away": "260 (89%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "13 (45%)",
+                  "away": "6 (43%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "36",
+                  "away": "163",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "127",
+                  "away": "97",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "194",
+                  "away": "291",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "7",
+                  "away": "13",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "2",
+                  "away": "19",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "1",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "0",
+                  "away": "8",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "2",
+                  "away": "8",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "0",
+                  "away": "10",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "2",
+                  "away": "18",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "39",
+                  "away": "61",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "163 (84%)",
+                  "away": "260 (89%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "0",
+                  "away": "8",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.45",
+                  "away": "1.58",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "2",
+                  "away": "18",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "2",
+                  "away": "19",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "advanced": {
+      "match_id": "m_2M85c1",
+      "teams": [
+        {
+          "team": {
+            "id": "t_3t6spd",
+            "name": "Toulouse"
+          },
+          "actions": 673,
+          "possession_value": {
+            "xt_total": 0.5467,
+            "vaep_total": 2.1192,
+            "vaep_offensive": 2.5996,
+            "vaep_defensive": -0.4804,
+            "pv_total": 3.0036,
+            "pv_offensive": 2.3926,
+            "pv_defensive": 0.6111
+          },
+          "passing": {
+            "passes": 401,
+            "pass_accuracy": 85.3,
+            "progressive_passes": 24,
+            "progressive_pass_distance": 433.1,
+            "passes_into_box": 7,
+            "key_passes": 6,
+            "assists": 1,
+            "through_balls": 2,
+            "crosses": 2,
+            "switches": 6
+          },
+          "carrying": {
+            "carries": 86,
+            "carry_distance": 1030.6,
+            "progressive_carries": 13,
+            "progressive_carry_distance": 591.3,
+            "carries_into_final_third": 8,
+            "carries_into_box": 1,
+            "take_ons": 13,
+            "take_ons_won": 6,
+            "miscontrols": 18,
+            "dispossessed": 7
+          },
+          "creation": {
+            "sca": 16,
+            "gca": 6,
+            "chances_created": 6,
+            "second_assists": 1,
+            "sca_breakdown": {
+              "pass_live": 7,
+              "pass_dead": 3,
+              "take_on": 1,
+              "shot": 3,
+              "foul_drawn": 1,
+              "defensive": 1
+            },
+            "xag": 0.8246
+          },
+          "defending": {
+            "tackles": 21,
+            "interceptions": 14,
+            "blocks": 8,
+            "clearances": 43,
+            "duels_won": 17,
+            "aerials": 17,
+            "aerials_won": 8,
+            "ppda": 24.5,
+            "opponent_passes": 490,
+            "defensive_actions": 20,
+            "challenges": 3,
+            "avg_defensive_action_x": 23.6,
+            "high_turnovers": 7,
+            "counterpress_regains_5s": 6,
+            "ball_recovery_time": 31.5
+          },
+          "territory": {
+            "possession_pct": 38.3,
+            "field_tilt": 20.5,
+            "final_third_entries": 24,
+            "box_entries": 6,
+            "avg_action_x": 37.4
+          },
+          "tempo": {
+            "passes_per_sequence": 4.04,
+            "sequence_time": 17.36,
+            "direct_speed": 1.71,
+            "buildup_attacks": 2,
+            "direct_attacks": 7
+          }
+        },
+        {
+          "team": {
+            "id": "t_3Ng6PH",
+            "name": "Rennes"
+          },
+          "actions": 1013,
+          "possession_value": {
+            "xt_total": 1.434,
+            "vaep_total": 0.9526,
+            "vaep_offensive": 1.7846,
+            "vaep_defensive": -0.8319,
+            "pv_total": 1.6912,
+            "pv_offensive": 1.4603,
+            "pv_defensive": 0.2309
+          },
+          "passing": {
+            "passes": 657,
+            "pass_accuracy": 88.7,
+            "progressive_passes": 32,
+            "progressive_pass_distance": 535.1,
+            "passes_into_box": 19,
+            "key_passes": 15,
+            "assists": 1,
+            "through_balls": 0,
+            "crosses": 14,
+            "switches": 6
+          },
+          "carrying": {
+            "carries": 204,
+            "carry_distance": 2162.5,
+            "progressive_carries": 17,
+            "progressive_carry_distance": 1186.3,
+            "carries_into_final_third": 19,
+            "carries_into_box": 2,
+            "take_ons": 19,
+            "take_ons_won": 8,
+            "miscontrols": 14,
+            "dispossessed": 11
+          },
+          "creation": {
+            "sca": 43,
+            "gca": 4,
+            "chances_created": 15,
+            "second_assists": 1,
+            "sca_breakdown": {
+              "pass_live": 32,
+              "pass_dead": 5,
+              "take_on": 1,
+              "shot": 3,
+              "foul_drawn": 2,
+              "defensive": 0
+            },
+            "xag": 0.7621
+          },
+          "defending": {
+            "tackles": 13,
+            "interceptions": 17,
+            "blocks": 2,
+            "clearances": 6,
+            "duels_won": 16,
+            "aerials": 17,
+            "aerials_won": 9,
+            "ppda": 9.23,
+            "opponent_passes": 360,
+            "defensive_actions": 39,
+            "challenges": 5,
+            "avg_defensive_action_x": 51.7,
+            "high_turnovers": 12,
+            "counterpress_regains_5s": 5,
+            "ball_recovery_time": 25.1
+          },
+          "territory": {
+            "possession_pct": 61.7,
+            "field_tilt": 79.5,
+            "final_third_entries": 77,
+            "box_entries": 17,
+            "avg_action_x": 55.5
+          },
+          "tempo": {
+            "passes_per_sequence": 6.15,
+            "sequence_time": 18.78,
+            "direct_speed": 1.67,
+            "buildup_attacks": 10,
+            "direct_attacks": 10
+          }
+        }
+      ]
+    },
+    "shots": {
+      "match_id": "m_2M85c1",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0KZVfw",
+              "player": {
+                "id": "p_0aRUSA",
+                "name": "Jacen Russell-Rowe",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/010c34bcaa9b1864903a8970820432483a59bda0c859856339a6d5b1ec1389f8.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 92.2,
+              "y": 23.3,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 1,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.7,
+              "blocked_y": 24.49
+            },
+            {
+              "id": "s_2fzTWb",
+              "player": {
+                "id": "p_2DoEnb",
+                "name": "Casper Tengstedt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a835f6ba8adf3439561c674f9fb758c124e1327a57791c4383a1ebf6f7cb5d.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 92.6,
+              "y": 32.02,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 45.96,
+              "goal_crossed_z": 1.7,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 1,
+              "event_type": "Miss",
+              "blocked_x": 98.63,
+              "blocked_y": 36.59
+            },
+            {
+              "id": "s_2AwFy8",
+              "player": {
+                "id": "p_4E3ez3",
+                "name": "Rasmus Nicolaisen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/de2be7c80ffcb2739ea2ead24814b713018d83c528ff0b69ffe2685e131fab03.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 98.05,
+              "y": 34.69,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.24,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 0.65,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 2,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.96,
+              "blocked_y": 34,
+              "keeper": {
+                "id": "p_46sgQN",
+                "name": "Kilian Belazzoug",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1ac26b036a1166e14713f8608830680ebf781f03a9f940febdeacc970d9ea37c.webp"
+              }
+            },
+            {
+              "id": "s_1zIGsD",
+              "player": {
+                "id": "p_3x0p3J",
+                "name": "Sion Oppong",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/de9e012b7aba6e56415cfcc525905ef29df2d3b923211d1847d938c7780f9cba.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 102.91,
+              "y": 31.1,
+              "expected_goals": 0.78,
+              "expected_goals_on_target": 0.82,
+              "is_on_target": true,
+              "goal_crossed_y": 32.78,
+              "goal_crossed_z": 1.43,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 2,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_46sgQN",
+                "name": "Kilian Belazzoug",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1ac26b036a1166e14713f8608830680ebf781f03a9f940febdeacc970d9ea37c.webp"
+              }
+            },
+            {
+              "id": "s_4NC43P",
+              "player": {
+                "id": "p_2DoEnb",
+                "name": "Casper Tengstedt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a835f6ba8adf3439561c674f9fb758c124e1327a57791c4383a1ebf6f7cb5d.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 94,
+              "y": 34,
+              "expected_goals": 0.79,
+              "expected_goals_on_target": 0.77,
+              "is_on_target": true,
+              "goal_crossed_y": 36.36,
+              "goal_crossed_z": 1.18,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "Penalty",
+              "minute": 21,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_46sgQN",
+                "name": "Kilian Belazzoug",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1ac26b036a1166e14713f8608830680ebf781f03a9f940febdeacc970d9ea37c.webp"
+              }
+            },
+            {
+              "id": "s_1j3cqn",
+              "player": {
+                "id": "p_30tMtl",
+                "name": "Mahamadou Nagida",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a8fc8f25213941ecff3564e14ab16b6cba4c1accf493ed22364dcff59e1433.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 82.71,
+              "y": 31.25,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 24.35,
+              "goal_crossed_z": 0.53,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 26,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_4RRLvJ",
+              "player": {
+                "id": "p_3dw0Uw",
+                "name": "Boulaye Dia",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/6c5e35c0827d550fdcd39525a8d62439cfa7276d5aabe87d46fbbc24f209c3f3.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 83.61,
+              "y": 43.16,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.08,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 91.1,
+              "blocked_y": 40.39
+            },
+            {
+              "id": "s_26v3LT",
+              "player": {
+                "id": "p_0aRUSA",
+                "name": "Jacen Russell-Rowe",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/010c34bcaa9b1864903a8970820432483a59bda0c859856339a6d5b1ec1389f8.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 94.77,
+              "y": 24,
+              "expected_goals": 0.08,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 35,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.22,
+              "blocked_y": 25.36
+            },
+            {
+              "id": "s_4gRyLV",
+              "player": {
+                "id": "p_3LVhBd",
+                "name": "Estéban Lepaul",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/05b7b8e782d24e7e94cf2ac3eabf45c5633eaf3aaec07f5a43803400b1555b6e.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 94.1,
+              "y": 24.96,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 39,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.74,
+              "blocked_y": 26.11
+            },
+            {
+              "id": "s_4GgU1n",
+              "player": {
+                "id": "p_2DoEnb",
+                "name": "Casper Tengstedt",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a835f6ba8adf3439561c674f9fb758c124e1327a57791c4383a1ebf6f7cb5d.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 95.45,
+              "y": 24.21,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 2.46,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 41,
+              "event_type": "Post"
+            },
+            {
+              "id": "s_1cWgdD",
+              "player": {
+                "id": "p_3B7VwJ",
+                "name": "Mousa Al Tamari",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ff29118b18704849202a4347776fb7f6c3017b6a20fe25397e383b6d22dc2f72.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 90.2,
+              "y": 39.12,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 45,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.54,
+              "blocked_y": 36.36,
+              "minute_added": 3
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_0E0Mql",
+              "player": {
+                "id": "p_30tMtl",
+                "name": "Mahamadou Nagida",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a8fc8f25213941ecff3564e14ab16b6cba4c1accf493ed22364dcff59e1433.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 76.52,
+              "y": 23.86,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 89.1,
+              "blocked_y": 29.21
+            },
+            {
+              "id": "s_2VyKvk",
+              "player": {
+                "id": "p_3B7VwJ",
+                "name": "Mousa Al Tamari",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/ff29118b18704849202a4347776fb7f6c3017b6a20fe25397e383b6d22dc2f72.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 100.92,
+              "y": 39.55,
+              "expected_goals": 0.12,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 38.37,
+              "goal_crossed_z": 3.38,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 59,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0jhMRw",
+              "player": {
+                "id": "p_3hj3bU",
+                "name": "Sebastian Szymański",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/29b05a3c523bed59358b73b1423db0f37437a49e6183ce5d60705715cb98aa63.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 88.8,
+              "y": 43.58,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 61,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.64,
+              "blocked_y": 40.05
+            },
+            {
+              "id": "s_3yBqxn",
+              "player": {
+                "id": "p_00YXmd",
+                "name": "Thomas Jørgensen",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/00632e47de76e5ff475802ee03f642b28e7ad9aedae55a7143a35f762050f621.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 89.9,
+              "y": 29.55,
+              "expected_goals": 0.39,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 31.94,
+              "goal_crossed_z": 0.28,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 63,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_46sgQN",
+                "name": "Kilian Belazzoug",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1ac26b036a1166e14713f8608830680ebf781f03a9f940febdeacc970d9ea37c.webp"
+              }
+            },
+            {
+              "id": "s_008OSg",
+              "player": {
+                "id": "p_30tMtl",
+                "name": "Mahamadou Nagida",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/99a8fc8f25213941ecff3564e14ab16b6cba4c1accf493ed22364dcff59e1433.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 82.71,
+              "y": 29.88,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.82,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 65,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.1,
+              "blocked_y": 32.63
+            },
+            {
+              "id": "s_39bBt4",
+              "player": {
+                "id": "p_4UQSzz",
+                "name": "Quentin Merlin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/8ea249356a97c1afc13b3e3dfce358f9331ae3464dd9f11158d17d78093c7818.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 79.67,
+              "y": 50.66,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 43.16,
+              "goal_crossed_z": 4.1,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 67,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_3IdtVy",
+              "player": {
+                "id": "p_3mp9O4",
+                "name": "Arnaud Nordin",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3e58e83c334b86acee077fb26c24b4b34d1ab012e06a6368532e8b2b5c90ec39.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 87.53,
+              "y": 37.2,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.46,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 1.5,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 68,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.29,
+              "blocked_y": 34.84,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_0sm1zc",
+              "player": {
+                "id": "p_473sT3",
+                "name": "Elías Legendre",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/aa4e8e87ebc01665ea8564cfbbcd33dba8fe44e792d0e18ecb1846f662fcde30.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 87.64,
+              "y": 53.46,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 36.97,
+              "goal_crossed_z": 1.14,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 69,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 36.21,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_1TPy4I",
+              "player": {
+                "id": "p_3LVhBd",
+                "name": "Estéban Lepaul",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/05b7b8e782d24e7e94cf2ac3eabf45c5633eaf3aaec07f5a43803400b1555b6e.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 98.44,
+              "y": 24.84,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.22,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 99.31,
+              "blocked_y": 25.88
+            },
+            {
+              "id": "s_1HUlrR",
+              "player": {
+                "id": "p_2lqRgz",
+                "name": "Anthony Rouault",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0e16d6da8b0b329b228a5ce09f357c85afbc8fd6393b4a99b9a9514d972e829a.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 97.96,
+              "y": 37.71,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0.11,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 0.94,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 74,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.67,
+              "blocked_y": 34.99,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_1eKH3B",
+              "player": {
+                "id": "p_0tePRG",
+                "name": "Bryan Reynolds",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/e8924bdfc20f6de0ebac5b43d5d4e596b761c98071c6584575e296bb7279d6d0.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 90.4,
+              "y": 19.02,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 33.85,
+              "goal_crossed_z": 0.85,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 78,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.58,
+              "blocked_y": 31.41,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_0RyXru",
+              "player": {
+                "id": "p_4RA3A7",
+                "name": "Valentin Rongier",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f3f017973566eeb6abc3e16afa8b081327e8e52acd5836d32a9e7c4c85e9321b.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 87.96,
+              "y": 33.92,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 80,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.5,
+              "blocked_y": 34
+            },
+            {
+              "id": "s_4ZY5ee",
+              "player": {
+                "id": "p_473sT3",
+                "name": "Elías Legendre",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/aa4e8e87ebc01665ea8564cfbbcd33dba8fe44e792d0e18ecb1846f662fcde30.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 80.01,
+              "y": 48.91,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.6,
+              "blocked_y": 41.89,
+              "minute_added": 1
+            },
+            {
+              "id": "s_4IKxWr",
+              "player": {
+                "id": "p_4RA3A7",
+                "name": "Valentin Rongier",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/f3f017973566eeb6abc3e16afa8b081327e8e52acd5836d32a9e7c4c85e9321b.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 84.51,
+              "y": 42.7,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.07,
+              "is_on_target": true,
+              "goal_crossed_y": 32.09,
+              "goal_crossed_z": 0.82,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 35.07,
+              "minute_added": 2,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_0WsQ6G",
+              "player": {
+                "id": "p_2lqRgz",
+                "name": "Anthony Rouault",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0e16d6da8b0b329b228a5ce09f357c85afbc8fd6393b4a99b9a9514d972e829a.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 91.9,
+              "y": 37.77,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 21.69,
+              "goal_crossed_z": 0.36,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "Miss",
+              "blocked_x": 100.26,
+              "blocked_y": 25.59,
+              "minute_added": 2
+            },
+            {
+              "id": "s_0ixcHJ",
+              "player": {
+                "id": "p_3hj3bU",
+                "name": "Sebastian Szymański",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/29b05a3c523bed59358b73b1423db0f37437a49e6183ce5d60705715cb98aa63.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 94.96,
+              "y": 11.81,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.37,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "FreeKick",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 101.11,
+              "blocked_y": 25.88,
+              "minute_added": 3
+            },
+            {
+              "id": "s_2QRXRn",
+              "player": {
+                "id": "p_3LVhBd",
+                "name": "Estéban Lepaul",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/05b7b8e782d24e7e94cf2ac3eabf45c5633eaf3aaec07f5a43803400b1555b6e.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 83.84,
+              "y": 38.28,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 31.56,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 5,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            },
+            {
+              "id": "s_2oqAWI",
+              "player": {
+                "id": "p_1uFQrQ",
+                "name": "Christ Tapé",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/49bbf0ff3e58737d6bcfc280cf8ace10304c399d8d100e64de888d2242875a7a.webp"
+              },
+              "team_id": "t_3t6spd",
+              "x": 95.25,
+              "y": 47.29,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 41.71,
+              "goal_crossed_z": 2.23,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 7
+            },
+            {
+              "id": "s_3HOUfN",
+              "player": {
+                "id": "p_2lqRgz",
+                "name": "Anthony Rouault",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0e16d6da8b0b329b228a5ce09f357c85afbc8fd6393b4a99b9a9514d972e829a.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 93.3,
+              "y": 37.71,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.15,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.61,
+              "blocked_y": 36.9,
+              "minute_added": 8
+            },
+            {
+              "id": "s_1G9zPm",
+              "player": {
+                "id": "p_3LVhBd",
+                "name": "Estéban Lepaul",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/05b7b8e782d24e7e94cf2ac3eabf45c5633eaf3aaec07f5a43803400b1555b6e.webp"
+              },
+              "team_id": "t_3Ng6PH",
+              "x": 94,
+              "y": 34,
+              "expected_goals": 0.79,
+              "expected_goals_on_target": 0.72,
+              "is_on_target": true,
+              "goal_crossed_y": 35.68,
+              "goal_crossed_z": 0.45,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "Penalty",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 12,
+              "keeper": {
+                "id": "p_33xAdU",
+                "name": "Guillaume Restes",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/4594f3f2452a49f3e2bb0656f398cc761c168aa6173e77eab366db8f27842d64.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "m_1UrggI",
+    "match_id": "m_1UrggI",
+    "league": "Ligue 1",
+    "league_id": "l_3FJFUl",
+    "season": "2026/2027",
+    "date": "2026-11-29",
+    "match": {
+      "id": "m_1UrggI",
+      "home_team": {
+        "id": "t_0xMlRV",
+        "name": "Lyon",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/c310928ed40f0513c11bd6ad30e631df2bd6256cd828fa906288cde82806ad33.webp"
+      },
+      "away_team": {
+        "id": "t_13gLEF",
+        "name": "Monaco",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/fc7189194b0929cc3fd7f474f626fb8ce6abafecff23857e50b3feb6fcfb5470.webp"
+      },
+      "date": "2026-11-29",
+      "time_utc": "2026-11-29T19:45:00Z",
+      "status": "finished",
+      "score_home": 1,
+      "score_away": 3
+    },
+    "collected_at": "2026-11-30T20:31:21.160275+00:00",
+    "stats": {
+      "match_id": "m_1UrggI",
+      "home_team": {
+        "id": "t_0xMlRV",
+        "name": "Lyon",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/c310928ed40f0513c11bd6ad30e631df2bd6256cd828fa906288cde82806ad33.webp"
+      },
+      "away_team": {
+        "id": "t_13gLEF",
+        "name": "Monaco",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/fc7189194b0929cc3fd7f474f626fb8ce6abafecff23857e50b3feb6fcfb5470.webp"
+      },
+      "periods": [
+        {
+          "period": "All",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "23",
+                  "away": "33",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "3",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "3",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "17",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "6",
+                  "away": "3",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "19",
+                  "away": "9",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "2",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "16 (76%)",
+                  "away": "5 (24%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "2 (33%)",
+                  "away": "10 (45%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "43",
+                  "away": "39",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "27 (44%)",
+                  "away": "34 (56%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "1.15",
+                  "away": "2.07",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "1.15",
+                  "away": "2.07",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "0.89",
+                  "away": "1.93",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.98",
+                  "away": "1.79",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.16",
+                  "away": "0.28",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "2",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "4 (22%)",
+                  "away": "1 (11%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "543 (88%)",
+                  "away": "342 (83%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "20 (51%)",
+                  "away": "13 (28%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "281",
+                  "away": "108",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "262",
+                  "away": "234",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "614",
+                  "away": "412",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "21",
+                  "away": "21",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "34",
+                  "away": "24",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "7",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "2",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "4",
+                  "away": "7",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "10",
+                  "away": "12",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "3",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "13",
+                  "away": "16",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "60",
+                  "away": "40",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "2",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "543 (88%)",
+                  "away": "342 (83%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "1",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "1",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "1.15",
+                  "away": "2.07",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "13",
+                  "away": "16",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "34",
+                  "away": "24",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "2",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "period": "FirstHalf",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "9",
+                  "away": "8",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "1",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "9",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "4",
+                  "away": "2",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "6",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "0",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "4 (100%)",
+                  "away": "0 (0%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "0 (0%)",
+                  "away": "4 (33%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "19",
+                  "away": "13",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "15 (54%)",
+                  "away": "13 (46%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.80",
+                  "away": "0.35",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "0.80",
+                  "away": "0.35",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "0.75",
+                  "away": "0.38",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.66",
+                  "away": "0.23",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.14",
+                  "away": "0.12",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "3 (33%)",
+                  "away": "1 (20%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "302 (92%)",
+                  "away": "209 (87%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "9 (50%)",
+                  "away": "4 (24%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "146",
+                  "away": "55",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "156",
+                  "away": "154",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "330",
+                  "away": "241",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "9",
+                  "away": "11",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "12",
+                  "away": "12",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "5",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "2",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "7",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "8",
+                  "away": "6",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "58",
+                  "away": "42",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "302 (92%)",
+                  "away": "209 (87%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "0",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.80",
+                  "away": "0.35",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "8",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "12",
+                  "away": "12",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "0",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "groups": [
+            {
+              "group_name": "Defence",
+              "items": [
+                {
+                  "title": "Clearances",
+                  "key": "clearances",
+                  "home": "14",
+                  "away": "25",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Interceptions",
+                  "key": "interceptions",
+                  "home": "2",
+                  "away": "5",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Keeper saves",
+                  "key": "keeper_saves",
+                  "home": "2",
+                  "away": "1",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Tackles",
+                  "key": "matchstats.headers.tackles",
+                  "home": "8",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocks",
+                  "key": "shot_blocks",
+                  "home": "2",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Discipline",
+              "items": [
+                {
+                  "title": "Fouls committed",
+                  "key": "fouls",
+                  "home": "13",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Red cards",
+                  "key": "red_cards",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "2",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Duels",
+              "items": [
+                {
+                  "title": "Aerial duels won",
+                  "key": "aerials_won",
+                  "home": "12 (71%)",
+                  "away": "5 (29%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Successful dribbles",
+                  "key": "dribbles_succeeded",
+                  "home": "2 (67%)",
+                  "away": "6 (60%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Duels won",
+                  "key": "duel_won",
+                  "home": "24",
+                  "away": "26",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Ground duels won",
+                  "key": "ground_duels_won",
+                  "home": "12 (36%)",
+                  "away": "21 (64%)",
+                  "format_type": "integerWithPercentage"
+                }
+              ]
+            },
+            {
+              "group_name": "Expected goals (xG)",
+              "items": [
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.35",
+                  "away": "1.72",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG non-penalty",
+                  "key": "expected_goals_non_penalty",
+                  "home": "0.35",
+                  "away": "1.72",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG on target (xGOT)",
+                  "key": "expected_goals_on_target",
+                  "home": "0.14",
+                  "away": "1.54",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG open play",
+                  "key": "expected_goals_open_play",
+                  "home": "0.33",
+                  "away": "1.56",
+                  "format_type": "double"
+                },
+                {
+                  "title": "xG set play",
+                  "key": "expected_goals_set_play",
+                  "home": "0.02",
+                  "away": "0.16",
+                  "format_type": "double"
+                }
+              ]
+            },
+            {
+              "group_name": "Passes",
+              "items": [
+                {
+                  "title": "Offsides",
+                  "key": "Offsides",
+                  "home": "1",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate crosses",
+                  "key": "accurate_crosses",
+                  "home": "1 (11%)",
+                  "away": "0 (0%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "241 (85%)",
+                  "away": "133 (78%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Accurate long balls",
+                  "key": "long_balls_accurate",
+                  "home": "11 (52%)",
+                  "away": "9 (30%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Opposition half",
+                  "key": "opposition_half_passes",
+                  "home": "135",
+                  "away": "53",
+                  "format_type": ""
+                },
+                {
+                  "title": "Own half",
+                  "key": "own_half_passes",
+                  "home": "106",
+                  "away": "80",
+                  "format_type": ""
+                },
+                {
+                  "title": "Passes",
+                  "key": "passes",
+                  "home": "284",
+                  "away": "171",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Throws",
+                  "key": "player_throws",
+                  "home": "12",
+                  "away": "10",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "22",
+                  "away": "12",
+                  "format_type": ""
+                }
+              ]
+            },
+            {
+              "group_name": "Shots",
+              "items": [
+                {
+                  "title": "Shots off target",
+                  "key": "ShotsOffTarget",
+                  "home": "2",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Blocked shots",
+                  "key": "blocked_shots",
+                  "home": "2",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots inside box",
+                  "key": "shots_inside_box",
+                  "home": "3",
+                  "away": "6",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots outside box",
+                  "key": "shots_outside_box",
+                  "home": "2",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Hit woodwork",
+                  "key": "shots_woodwork",
+                  "home": "0",
+                  "away": "0",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "5",
+                  "away": "10",
+                  "format_type": "integer"
+                }
+              ]
+            },
+            {
+              "group_name": "Top stats",
+              "items": [
+                {
+                  "title": "Ball possession",
+                  "key": "BallPossesion",
+                  "home": "62",
+                  "away": "38",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Shots on target",
+                  "key": "ShotsOnTarget",
+                  "home": "1",
+                  "away": "4",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Accurate passes",
+                  "key": "accurate_passes",
+                  "home": "241 (85%)",
+                  "away": "133 (78%)",
+                  "format_type": "integerWithPercentage"
+                },
+                {
+                  "title": "Big chances",
+                  "key": "big_chance",
+                  "home": "1",
+                  "away": "3",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Big chances missed",
+                  "key": "big_chance_missed_title",
+                  "home": "1",
+                  "away": "1",
+                  "format_type": ""
+                },
+                {
+                  "title": "Corners",
+                  "key": "corners",
+                  "home": "0",
+                  "away": "2",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Expected goals (xG)",
+                  "key": "expected_goals",
+                  "home": "0.35",
+                  "away": "1.72",
+                  "format_type": "double"
+                },
+                {
+                  "title": "Total shots",
+                  "key": "total_shots",
+                  "home": "5",
+                  "away": "10",
+                  "format_type": "integer"
+                },
+                {
+                  "title": "Touches in opposition box",
+                  "key": "touches_opp_box",
+                  "home": "22",
+                  "away": "12",
+                  "format_type": ""
+                },
+                {
+                  "title": "Yellow cards",
+                  "key": "yellow_cards",
+                  "home": "2",
+                  "away": "1",
+                  "format_type": "integer"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "advanced": {
+      "match_id": "m_1UrggI",
+      "teams": [
+        {
+          "team": {
+            "id": "t_0xMlRV",
+            "name": "Lyon"
+          },
+          "actions": 952,
+          "possession_value": {
+            "xt_total": 1.4881,
+            "vaep_total": 0.6182,
+            "vaep_offensive": 1.1437,
+            "vaep_defensive": -0.5254,
+            "pv_total": 0.7286,
+            "pv_offensive": 0.8948,
+            "pv_defensive": -0.1662
+          },
+          "passing": {
+            "passes": 625,
+            "pass_accuracy": 86.7,
+            "progressive_passes": 36,
+            "progressive_pass_distance": 633,
+            "passes_into_box": 15,
+            "key_passes": 10,
+            "assists": 1,
+            "through_balls": 0,
+            "crosses": 17,
+            "switches": 6
+          },
+          "carrying": {
+            "carries": 162,
+            "carry_distance": 1896.2,
+            "progressive_carries": 22,
+            "progressive_carry_distance": 1062.6,
+            "carries_into_final_third": 17,
+            "carries_into_box": 6,
+            "take_ons": 7,
+            "take_ons_won": 2,
+            "miscontrols": 27,
+            "dispossessed": 3
+          },
+          "creation": {
+            "sca": 26,
+            "gca": 2,
+            "chances_created": 10,
+            "second_assists": 1,
+            "sca_breakdown": {
+              "pass_live": 21,
+              "pass_dead": 2,
+              "take_on": 0,
+              "shot": 2,
+              "foul_drawn": 0,
+              "defensive": 1
+            },
+            "xag": null
+          },
+          "defending": {
+            "tackles": 17,
+            "interceptions": 10,
+            "blocks": 6,
+            "clearances": 23,
+            "duels_won": 14,
+            "aerials": 21,
+            "aerials_won": 16,
+            "ppda": 9.72,
+            "opponent_passes": 350,
+            "defensive_actions": 36,
+            "challenges": 5,
+            "avg_defensive_action_x": 40.1,
+            "high_turnovers": 10,
+            "counterpress_regains_5s": 7,
+            "ball_recovery_time": 23.7
+          },
+          "territory": {
+            "possession_pct": 59.8,
+            "field_tilt": 71.7,
+            "final_third_entries": 57,
+            "box_entries": 21,
+            "avg_action_x": 50.8
+          },
+          "tempo": {
+            "passes_per_sequence": 5.49,
+            "sequence_time": 16.14,
+            "direct_speed": 1.81,
+            "buildup_attacks": 5,
+            "direct_attacks": 9
+          }
+        },
+        {
+          "team": {
+            "id": "t_13gLEF",
+            "name": "Monaco"
+          },
+          "actions": 650,
+          "possession_value": {
+            "xt_total": 0.4702,
+            "vaep_total": 2.7184,
+            "vaep_offensive": 2.9517,
+            "vaep_defensive": -0.2333,
+            "pv_total": 2.6529,
+            "pv_offensive": 2.7975,
+            "pv_defensive": -0.1446
+          },
+          "passing": {
+            "passes": 393,
+            "pass_accuracy": 83.7,
+            "progressive_passes": 19,
+            "progressive_pass_distance": 295.8,
+            "passes_into_box": 5,
+            "key_passes": 7,
+            "assists": 1,
+            "through_balls": 0,
+            "crosses": 5,
+            "switches": 3
+          },
+          "carrying": {
+            "carries": 72,
+            "carry_distance": 1054.8,
+            "progressive_carries": 16,
+            "progressive_carry_distance": 612.6,
+            "carries_into_final_third": 6,
+            "carries_into_box": 3,
+            "take_ons": 22,
+            "take_ons_won": 10,
+            "miscontrols": 20,
+            "dispossessed": 5
+          },
+          "creation": {
+            "sca": 30,
+            "gca": 5,
+            "chances_created": 7,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 15,
+              "pass_dead": 4,
+              "take_on": 5,
+              "shot": 6,
+              "foul_drawn": 0,
+              "defensive": 0
+            },
+            "xag": null
+          },
+          "defending": {
+            "tackles": 7,
+            "interceptions": 11,
+            "blocks": 3,
+            "clearances": 37,
+            "duels_won": 13,
+            "aerials": 21,
+            "aerials_won": 5,
+            "ppda": 19.08,
+            "opponent_passes": 458,
+            "defensive_actions": 24,
+            "challenges": 2,
+            "avg_defensive_action_x": 27.6,
+            "high_turnovers": 8,
+            "counterpress_regains_5s": 5,
+            "ball_recovery_time": 29.4
+          },
+          "territory": {
+            "possession_pct": 40.2,
+            "field_tilt": 28.3,
+            "final_third_entries": 26,
+            "box_entries": 6,
+            "avg_action_x": 42.7
+          },
+          "tempo": {
+            "passes_per_sequence": 3.36,
+            "sequence_time": 12.81,
+            "direct_speed": 1.95,
+            "buildup_attacks": 0,
+            "direct_attacks": 5
+          }
+        }
+      ]
+    },
+    "shots": {
+      "match_id": "m_1UrggI",
+      "periods": [
+        {
+          "period": "FirstHalf",
+          "shots": [
+            {
+              "id": "s_0QOOTs",
+              "player": {
+                "id": "p_1BMpWA",
+                "name": "Abner",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/82f5a6320498ac6ca71c3d9f865b73b6bc6a49e033345008cc5d6cd0aaee6080.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 98.15,
+              "y": 36.52,
+              "expected_goals": 0.12,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 33.7,
+              "goal_crossed_z": 4.94,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 5,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_1K13bG",
+              "player": {
+                "id": "p_1VEqfS",
+                "name": "Ruben Kluivert",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a0a91f74040260eba525dace71026333dc5d87c1dce2729a8692e377b4a6f043.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 95.25,
+              "y": 35.45,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 60.59,
+              "goal_crossed_z": 1.61,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "RegularPlay",
+              "minute": 14,
+              "event_type": "Miss",
+              "blocked_x": 100.35,
+              "blocked_y": 46.45
+            },
+            {
+              "id": "s_4X1Zoj",
+              "player": {
+                "id": "p_1vRs7e",
+                "name": "Keito Nakamura",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/88084aa257cadbaa620e4c181e0acea7c5d87a8400f36354baf32933bed63f77.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 92.2,
+              "y": 30.34,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.75,
+              "is_on_target": true,
+              "goal_crossed_y": 36.67,
+              "goal_crossed_z": 0.24,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 15,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_3CPqhK",
+                "name": "Lukás Hrádecky",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/bd2ce9ed83daec54784c605638fbd90efc69c03cf7c5ce2a2de67801131deeac.webp"
+              }
+            },
+            {
+              "id": "s_3ocKWy",
+              "player": {
+                "id": "p_1vRs7e",
+                "name": "Keito Nakamura",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/88084aa257cadbaa620e4c181e0acea7c5d87a8400f36354baf32933bed63f77.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 93.4,
+              "y": 46.73,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.53,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 17,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.34,
+              "blocked_y": 41.77
+            },
+            {
+              "id": "s_33aJ3I",
+              "player": {
+                "id": "p_1BMpWA",
+                "name": "Abner",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/82f5a6320498ac6ca71c3d9f865b73b6bc6a49e033345008cc5d6cd0aaee6080.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 96.03,
+              "y": 34.38,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.14,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 18,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.15,
+              "blocked_y": 34.53
+            },
+            {
+              "id": "s_4MrCjD",
+              "player": {
+                "id": "p_1QJNCa",
+                "name": "Tanner Tessmann",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c86a593496dae9a0e7966493a36b797e5238d109fc5532ac4ba16f1ae56dc213.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 97.47,
+              "y": 36.29,
+              "expected_goals": 0.1,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 39.21,
+              "goal_crossed_z": 0.89,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 18,
+              "event_type": "Miss",
+              "blocked_x": 99.59,
+              "blocked_y": 37.05
+            },
+            {
+              "id": "s_3XYMxo",
+              "player": {
+                "id": "p_14FWfs",
+                "name": "Khalis Merah",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2455f5f8702b2c80a06b61fb89e3c7b775eed9e9c1ab2cdc1d890f99a659a853.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 100.16,
+              "y": 29.21,
+              "expected_goals": 0.27,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 30.65,
+              "goal_crossed_z": 4.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 19,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2jF9xe",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 96.12,
+              "y": 25.24,
+              "expected_goals": 0.15,
+              "expected_goals_on_target": 0.37,
+              "is_on_target": true,
+              "goal_crossed_y": 31.18,
+              "goal_crossed_z": 1.06,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 23,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            },
+            {
+              "id": "s_0vkSPb",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 93.3,
+              "y": 37.95,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 35.07,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 28,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.74,
+              "blocked_y": 37.7
+            },
+            {
+              "id": "s_3ZzmFY",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 94.48,
+              "y": 40.89,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.06,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "SetPiece",
+              "minute": 29,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.61,
+              "blocked_y": 39.71
+            },
+            {
+              "id": "s_0KmhOA",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 97.76,
+              "y": 45.61,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "Header",
+              "situation": "FromCorner",
+              "minute": 29,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 100.54,
+              "blocked_y": 41.37
+            },
+            {
+              "id": "s_1DrSsq",
+              "player": {
+                "id": "p_4D3NlZ",
+                "name": "Vanderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3af45e2d4221660bf0c06830446b7e07efc8eda7f3b01e496c93e76cf144415d.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 92.1,
+              "y": 46.73,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 36.14,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "FastBreak",
+              "minute": 30,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 95.35,
+              "blocked_y": 44
+            },
+            {
+              "id": "s_2Q81kf",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 91.2,
+              "y": 18.81,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0.01,
+              "is_on_target": true,
+              "goal_crossed_y": 34.31,
+              "goal_crossed_z": 0.16,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 43,
+              "event_type": "AttemptSaved",
+              "blocked_x": 103.48,
+              "blocked_y": 32.25,
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            },
+            {
+              "id": "s_2fS6UQ",
+              "player": {
+                "id": "p_1QJNCa",
+                "name": "Tanner Tessmann",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/c86a593496dae9a0e7966493a36b797e5238d109fc5532ac4ba16f1ae56dc213.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 77.08,
+              "y": 35.3,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 40.3,
+              "goal_crossed_z": 0.8,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 45,
+              "event_type": "Miss",
+              "minute_added": 3
+            }
+          ]
+        },
+        {
+          "period": "SecondHalf",
+          "shots": [
+            {
+              "id": "s_3AZ7YO",
+              "player": {
+                "id": "p_44xcPc",
+                "name": "Lamine Camara",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e87dd886f6f15fea16415f356a57f59ed63b6f0fcfd2aab71349b27991aa869.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 79.44,
+              "y": 28.2,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.92,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 47,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 92.2,
+              "blocked_y": 31.1
+            },
+            {
+              "id": "s_35Q6Ht",
+              "player": {
+                "id": "p_2HKpPp",
+                "name": "Takumi Minamino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/53c9a268e38e54f771f5ede31b8e16421b82594c6370fceff06608a0be9cea1f.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 91.1,
+              "y": 37.58,
+              "expected_goals": 0.13,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.95,
+              "goal_crossed_z": 6.15,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "ThrowInSetPiece",
+              "minute": 47,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2nfqZt",
+              "player": {
+                "id": "p_2dJeZc",
+                "name": "Jordan Teze",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/75060c25175e8969c39e8ac45f6d9c07df168cfe77d18b70bf6394834e636d05.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 79.89,
+              "y": 18.95,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0.02,
+              "is_on_target": true,
+              "goal_crossed_y": 33.24,
+              "goal_crossed_z": 0.04,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 48,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.34,
+              "blocked_y": 32.47,
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            },
+            {
+              "id": "s_4csLOo",
+              "player": {
+                "id": "p_0ZgYBY",
+                "name": "Folarin Balogun",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/038159417d42ae1e34d5eb88e5fab2c4ea0712764f5aff0d0637be325977c858.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 90.3,
+              "y": 21.34,
+              "expected_goals": 0.03,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 32.93,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 52,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 93.9,
+              "blocked_y": 24.07
+            },
+            {
+              "id": "s_2dSHNL",
+              "player": {
+                "id": "p_44xcPc",
+                "name": "Lamine Camara",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1e87dd886f6f15fea16415f356a57f59ed63b6f0fcfd2aab71349b27991aa869.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 78.88,
+              "y": 30.49,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.17,
+              "goal_crossed_z": 6.64,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "FromCorner",
+              "minute": 53,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_2ACDNV",
+              "player": {
+                "id": "p_2Sy0t7",
+                "name": "Matthis Abline",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/0f52ee4c806ae5d4d3d2902f553e866eeadc31ae85201f326d9a9e39793fa0fd.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 91.7,
+              "y": 26.29,
+              "expected_goals": 0.05,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.69,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 94.1,
+              "blocked_y": 27.78
+            },
+            {
+              "id": "s_03WG1j",
+              "player": {
+                "id": "p_2dJeZc",
+                "name": "Jordan Teze",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/75060c25175e8969c39e8ac45f6d9c07df168cfe77d18b70bf6394834e636d05.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 80.46,
+              "y": 28.45,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 43.04,
+              "goal_crossed_z": 6.15,
+              "is_inside_box": false,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 63,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0NIM7A",
+              "player": {
+                "id": "p_4SXEB4",
+                "name": "Zachary Athekame",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/192b8e260e9145402fa7cc542df66ed7305bff370ec04c59f828e15a815a7061.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 87.21,
+              "y": 21.34,
+              "expected_goals": 0.04,
+              "expected_goals_on_target": 0.14,
+              "is_on_target": true,
+              "goal_crossed_y": 36.06,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 68,
+              "event_type": "AttemptSaved",
+              "blocked_x": 104.05,
+              "blocked_y": 32.09,
+              "keeper": {
+                "id": "p_3CPqhK",
+                "name": "Lukás Hrádecky",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/bd2ce9ed83daec54784c605638fbd90efc69c03cf7c5ce2a2de67801131deeac.webp"
+              }
+            },
+            {
+              "id": "s_4XVs0g",
+              "player": {
+                "id": "p_2HKpPp",
+                "name": "Takumi Minamino",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/53c9a268e38e54f771f5ede31b8e16421b82594c6370fceff06608a0be9cea1f.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 99.78,
+              "y": 43.3,
+              "expected_goals": 0.07,
+              "expected_goals_on_target": 0.13,
+              "is_on_target": true,
+              "goal_crossed_y": 34.84,
+              "goal_crossed_z": 0.33,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 71,
+              "event_type": "AttemptSaved",
+              "blocked_x": 100.83,
+              "blocked_y": 42,
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            },
+            {
+              "id": "s_1OGHMC",
+              "player": {
+                "id": "p_4D3NlZ",
+                "name": "Vanderson",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/3af45e2d4221660bf0c06830446b7e07efc8eda7f3b01e496c93e76cf144415d.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 101.3,
+              "y": 32.78,
+              "expected_goals": 0.97,
+              "expected_goals_on_target": 0.99,
+              "is_on_target": true,
+              "goal_crossed_y": 33.31,
+              "goal_crossed_z": 0.37,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "RegularPlay",
+              "minute": 71,
+              "event_type": "Goal",
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            },
+            {
+              "id": "s_2Zmnka",
+              "player": {
+                "id": "p_3Ogl1G",
+                "name": "Corentin Tolisso",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/77a9b4fe65df290b5b8a2e7bc40d556d53456632fd833f6a0ac4fe2086482cde.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 93,
+              "y": 42.06,
+              "expected_goals": 0.11,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 75,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 96.61,
+              "blocked_y": 39.55
+            },
+            {
+              "id": "s_1S8UG7",
+              "player": {
+                "id": "p_3GO77q",
+                "name": "Felix Bacher",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/44c3c29a07a91d033bbd3473419ae9bffeaea48f2576b86d2cb23c5ebf734b71.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 73.25,
+              "y": 26.77,
+              "expected_goals": 0.01,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 32.25,
+              "goal_crossed_z": 5.43,
+              "is_inside_box": false,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 76,
+              "event_type": "Miss"
+            },
+            {
+              "id": "s_0NDJUI",
+              "player": {
+                "id": "p_37JxPI",
+                "name": "Noah Nartey",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/a50d2d8966df5e7a6d329c27febb02db5640bc5263ac38ff70a3f87c00f92d07.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 90.7,
+              "y": 50.45,
+              "expected_goals": 0.02,
+              "expected_goals_on_target": 0,
+              "is_on_target": true,
+              "goal_crossed_y": 34.99,
+              "goal_crossed_z": 1.22,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "SetPiece",
+              "minute": 90,
+              "event_type": "AttemptSaved",
+              "is_blocked": true,
+              "blocked_x": 98.73,
+              "blocked_y": 42,
+              "minute_added": 1
+            },
+            {
+              "id": "s_041VYZ",
+              "player": {
+                "id": "p_3JDbsM",
+                "name": "Kaïl Boudache",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/2022263810c5e9c82ab8fea920c6098eae06731e9c4252bca6baa9f29ba3d7f1.webp"
+              },
+              "team_id": "t_0xMlRV",
+              "x": 102.53,
+              "y": 27.45,
+              "expected_goals": 0.17,
+              "expected_goals_on_target": 0,
+              "is_on_target": false,
+              "goal_crossed_y": 27.78,
+              "goal_crossed_z": 0.8,
+              "is_inside_box": true,
+              "shot_type": "RightFoot",
+              "situation": "RegularPlay",
+              "minute": 90,
+              "event_type": "Miss",
+              "minute_added": 8
+            },
+            {
+              "id": "s_4E3StQ",
+              "player": {
+                "id": "p_0ZgYBY",
+                "name": "Folarin Balogun",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/038159417d42ae1e34d5eb88e5fab2c4ea0712764f5aff0d0637be325977c858.webp"
+              },
+              "team_id": "t_13gLEF",
+              "x": 97.86,
+              "y": 42.52,
+              "expected_goals": 0.38,
+              "expected_goals_on_target": 0.4,
+              "is_on_target": true,
+              "goal_crossed_y": 32.63,
+              "goal_crossed_z": 0.21,
+              "is_inside_box": true,
+              "shot_type": "LeftFoot",
+              "situation": "FastBreak",
+              "minute": 90,
+              "event_type": "Goal",
+              "minute_added": 10,
+              "keeper": {
+                "id": "p_43i3j0",
+                "name": "Dominik Greif",
+                "position_id": null,
+                "image_url": "https://cdn.pitchapi.dev/images/players/1d031aae6959604361fb40c41cdbd57af3a73236a28788a11bc5e5d481da368c.webp"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "id": "m_4f73g7",
     "match_id": "m_4f73g7",
     "league": "Ligue 1",
