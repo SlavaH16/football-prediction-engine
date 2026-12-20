@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T13:35:30.067233+00:00",
+  "generated_at": "2026-12-20T13:47:15.091570+00:00",
   "cutoff_date": "2023-10-16",
   "max_new_matches": 180,
   "max_per_league": 30,
-  "known_ids_before_run": 9674,
-  "new_matches_saved": 3,
-  "known_ids_after_run": 9677,
-  "discovered_unstored_matches": 3,
+  "known_ids_before_run": 9719,
+  "new_matches_saved": 18,
+  "known_ids_after_run": 9737,
+  "discovered_unstored_matches": 18,
   "leagues": [
     {
       "league": "Premier League",
       "league_id": "l_4WFCIZ",
-      "new_matches": 0,
+      "new_matches": 5,
       "file": "data/pitchapi_history/Premier_League_2026_2027.json",
       "seasons_scanned": 6
     },
@@ -25,21 +25,21 @@
     {
       "league": "Bundesliga",
       "league_id": "l_1Isor4",
-      "new_matches": 1,
+      "new_matches": 5,
       "file": "data/pitchapi_history/Bundesliga_2026_2027.json",
       "seasons_scanned": 6
     },
     {
       "league": "LaLiga",
       "league_id": "l_0ErfuF",
-      "new_matches": 0,
+      "new_matches": 4,
       "file": "data/pitchapi_history/LaLiga_2026_2027.json",
       "seasons_scanned": 6
     },
     {
       "league": "Serie A",
       "league_id": "l_0ALvwF",
-      "new_matches": 2,
+      "new_matches": 4,
       "file": "data/pitchapi_history/Serie_A_2026_2027.json",
       "seasons_scanned": 6
     },
@@ -51,5 +51,7 @@
       "seasons_scanned": 6
     }
   ],
-  "errors": []
+  "errors": [
+    "Serie A 2026/2027 match m_05d7pu advanced: NotFoundError: no advanced analytics for this match (code=ANALYTICS_UNAVAILABLE, status=404, request_id=01a293b4-be70-7e35-8418-0bc117968d8f)"
+  ]
 }
