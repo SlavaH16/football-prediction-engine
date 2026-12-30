@@ -1948786,6 +1948786,228 @@
     }
   },
   {
+    "id": "m_3lS9zI",
+    "match_id": "m_3lS9zI",
+    "league": "LaLiga",
+    "league_id": "l_0ErfuF",
+    "season": "2023/2024",
+    "date": "2024-03-03",
+    "match": {
+      "id": "m_3lS9zI",
+      "home_team": {
+        "id": "t_06N2GA",
+        "name": "Mallorca",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/a48dc8066e8b763f81f4eeba2dbe2f334b9357d6a7ac75b2ea5125b7ff6087b7.webp"
+      },
+      "away_team": {
+        "id": "t_1pKstK",
+        "name": "Girona",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/7946f31d31cb3e5a2206bc8257b3385049cbc8b3da3536eb0660f452a3a29ac5.webp"
+      },
+      "date": "2024-03-03",
+      "time_utc": "2024-03-03T17:30:00Z",
+      "status": "finished",
+      "score_home": 1,
+      "score_away": 0
+    },
+    "collected_at": "2026-12-30T15:34:15.198265+00:00",
+    "stats": {
+      "match_id": "m_3lS9zI",
+      "home_team": {
+        "id": "t_06N2GA",
+        "name": "Mallorca",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/a48dc8066e8b763f81f4eeba2dbe2f334b9357d6a7ac75b2ea5125b7ff6087b7.webp"
+      },
+      "away_team": {
+        "id": "t_1pKstK",
+        "name": "Girona",
+        "image_url": "https://cdn.pitchapi.dev/images/teams/7946f31d31cb3e5a2206bc8257b3385049cbc8b3da3536eb0660f452a3a29ac5.webp"
+      },
+      "periods": []
+    },
+    "advanced": {
+      "match_id": "m_3lS9zI",
+      "teams": [
+        {
+          "team": {
+            "id": "t_06N2GA",
+            "name": "Mallorca"
+          },
+          "actions": 558,
+          "possession_value": {
+            "xt_total": 0.4452,
+            "vaep_total": 1.0025,
+            "vaep_offensive": 1.0573,
+            "vaep_defensive": -0.0548,
+            "pv_total": 1.1321,
+            "pv_offensive": 0.8972,
+            "pv_defensive": 0.2349
+          },
+          "passing": {
+            "passes": 314,
+            "pass_accuracy": 71.3,
+            "progressive_passes": 16,
+            "progressive_pass_distance": 275.3,
+            "passes_into_box": 2,
+            "key_passes": 7,
+            "assists": 0,
+            "through_balls": 1,
+            "crosses": 14,
+            "switches": 4
+          },
+          "carrying": {
+            "carries": 76,
+            "carry_distance": 914.8,
+            "progressive_carries": 9,
+            "progressive_carry_distance": 418.9,
+            "carries_into_final_third": 7,
+            "carries_into_box": 3,
+            "take_ons": 6,
+            "take_ons_won": 5,
+            "miscontrols": 15,
+            "dispossessed": 5
+          },
+          "creation": {
+            "sca": 30,
+            "gca": 2,
+            "chances_created": 7,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 17,
+              "pass_dead": 6,
+              "take_on": 0,
+              "shot": 5,
+              "foul_drawn": 0,
+              "defensive": 2
+            },
+            "xag": 0.6433
+          },
+          "defending": {
+            "tackles": 13,
+            "interceptions": 19,
+            "blocks": 4,
+            "clearances": 22,
+            "duels_won": 10,
+            "aerials": 29,
+            "aerials_won": 17,
+            "ppda": 10.86,
+            "opponent_passes": 391,
+            "defensive_actions": 36,
+            "challenges": 7,
+            "avg_defensive_action_x": 34.2,
+            "high_turnovers": 11,
+            "counterpress_regains_5s": 13,
+            "ball_recovery_time": 21.2
+          },
+          "territory": {
+            "possession_pct": 39.9,
+            "field_tilt": 35.4,
+            "final_third_entries": 28,
+            "box_entries": 3,
+            "avg_action_x": 45.7
+          },
+          "tempo": {
+            "passes_per_sequence": 3,
+            "sequence_time": 11,
+            "direct_speed": 2.48,
+            "buildup_attacks": 0,
+            "direct_attacks": 5
+          }
+        },
+        {
+          "team": {
+            "id": "t_1pKstK",
+            "name": "Girona"
+          },
+          "actions": 804,
+          "possession_value": {
+            "xt_total": 1,
+            "vaep_total": 0.2822,
+            "vaep_offensive": 0.5591,
+            "vaep_defensive": -0.2769,
+            "pv_total": 0.3971,
+            "pv_offensive": 0.3209,
+            "pv_defensive": 0.0762
+          },
+          "passing": {
+            "passes": 482,
+            "pass_accuracy": 82,
+            "progressive_passes": 35,
+            "progressive_pass_distance": 634.1,
+            "passes_into_box": 11,
+            "key_passes": 10,
+            "assists": 0,
+            "through_balls": 1,
+            "crosses": 10,
+            "switches": 1
+          },
+          "carrying": {
+            "carries": 158,
+            "carry_distance": 2004.5,
+            "progressive_carries": 25,
+            "progressive_carry_distance": 1260.3,
+            "carries_into_final_third": 21,
+            "carries_into_box": 3,
+            "take_ons": 23,
+            "take_ons_won": 11,
+            "miscontrols": 12,
+            "dispossessed": 4
+          },
+          "creation": {
+            "sca": 30,
+            "gca": 0,
+            "chances_created": 10,
+            "second_assists": 0,
+            "sca_breakdown": {
+              "pass_live": 24,
+              "pass_dead": 2,
+              "take_on": 2,
+              "shot": 1,
+              "foul_drawn": 1,
+              "defensive": 0
+            },
+            "xag": 0.4821
+          },
+          "defending": {
+            "tackles": 6,
+            "interceptions": 20,
+            "blocks": 7,
+            "clearances": 14,
+            "duels_won": 15,
+            "aerials": 29,
+            "aerials_won": 12,
+            "ppda": 8.44,
+            "opponent_passes": 270,
+            "defensive_actions": 32,
+            "challenges": 4,
+            "avg_defensive_action_x": 38.4,
+            "high_turnovers": 10,
+            "counterpress_regains_5s": 14,
+            "ball_recovery_time": 15.8
+          },
+          "territory": {
+            "possession_pct": 60.1,
+            "field_tilt": 64.6,
+            "final_third_entries": 57,
+            "box_entries": 13,
+            "avg_action_x": 50
+          },
+          "tempo": {
+            "passes_per_sequence": 3.47,
+            "sequence_time": 10.59,
+            "direct_speed": 2.53,
+            "buildup_attacks": 1,
+            "direct_attacks": 11
+          }
+        }
+      ]
+    },
+    "shots": {
+      "match_id": "m_3lS9zI",
+      "periods": null
+    }
+  },
+  {
     "id": "m_1izSsD",
     "match_id": "m_1izSsD",
     "league": "LaLiga",
